@@ -1,0 +1,939 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Uday Huts Family Restaurant — Private Hut Dining | North Indian Cuisine | Yelahanka, Bengaluru</title>
+  <meta name="description" content="Experience authentic North Indian cuisine in private rustic huts. Famous for Chicken Ghee Roast, Chilli Chicken & more. Rated 4.1★ from 5,000+ reviews in Yelahanka, Bengaluru." />
+  <link rel="canonical" href="https://udayhuts.com/" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='8' fill='%236B1D2A'/%3E%3Cpath d='M18 6L6 14v10l12 7 12-7V14L18 6z' fill='none' stroke='%23C8A962' stroke-width='2'/%3E%3C/svg%3E" />
+  <meta name="theme-color" content="#6B1D2A" />
+  <meta property="og:type" content="restaurant" />
+  <meta property="og:title" content="Uday Huts Family Restaurant — Private Hut Dining, Yelahanka" />
+  <meta property="og:description" content="North Indian cuisine in private rustic huts. Reserve your hut today." />
+  <meta property="og:url" content="https://udayhuts.com/" />
+  <meta property="og:image" content="https://udayhuts.com/images/hero.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Uday Huts Family Restaurant",
+    "image": ["https://udayhuts.com/images/hero.png"],
+    "url": "https://udayhuts.com",
+    "telephone": "+91-9880275789",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "3rd Cross Rd, Yashoda Nagar, Yelahanka",
+      "addressLocality": "Bengaluru",
+      "addressRegion": "Karnataka",
+      "postalCode": "560065",
+      "addressCountry": "IN"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": "13.077001",
+      "longitude": "77.5924657"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.1",
+      "reviewCount": "5199"
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+      "opens": "11:30",
+      "closes": "23:00"
+    },
+    "servesCuisine": ["North Indian", "Indian", "Continental"],
+    "priceRange": "₹₹",
+    "acceptsReservations": "True"
+  }
+  </script>
+</head>
+<body>
+  <!-- ============ NAVIGATION ============ -->
+  <nav class="nav" id="nav" role="navigation" aria-label="Main navigation">
+    <div class="nav__inner">
+      <a href="#hero" class="nav__logo" aria-label="Uday Huts Home">
+        <svg class="nav__logo-icon" width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <path d="M18 3L4 12v12l14 9 14-9V12L18 3z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+          <path d="M18 3v30M4 12l14 9 14-9" stroke="currentColor" stroke-width="1.5" opacity="0.5"/>
+          <circle cx="18" cy="16" r="4" fill="currentColor" opacity="0.8"/>
+        </svg>
+        <span class="nav__logo-text">Uday<span class="nav__logo-accent">Huts</span></span>
+      </a>
+      <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Open menu">
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+      </button>
+      <button class="theme-toggle" id="themeToggle" aria-label="Switch to light theme" title="Toggle theme">◐</button>
+      <ul class="nav__links" id="navMenu" role="menubar">
+        <li><a href="#story" class="nav__link" data-section="story">Our Story</a></li>
+        <li><a href="#highlights" class="nav__link" data-section="highlights">Highlights</a></li>
+        <li><a href="#menu-preview" class="nav__link" data-section="menu-preview">Menu</a></li>
+        <li><a href="#reviews" class="nav__link" data-section="reviews">Reviews</a></li>
+        <li><a href="#gallery" class="nav__link" data-section="gallery">Gallery</a></li>
+        <li><a href="#huts" class="nav__link" data-section="huts">Private Huts</a></li>
+        <li><a href="#contact" class="nav__link" data-section="contact">Contact</a></li>
+        <li><a href="#reserve" class="nav__cta nav__cta--outline" data-section="reserve">Reserve a Hut</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Mobile nav overlay -->
+  <div class="nav-overlay" id="navOverlay" aria-hidden="true">
+    <button class="nav-overlay__close" id="navClose" aria-label="Close menu">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <ul class="nav-overlay__list">
+      <li><a href="#story" class="nav-overlay__link">Our Story</a></li>
+      <li><a href="#highlights" class="nav-overlay__link">Highlights</a></li>
+      <li><a href="#menu-preview" class="nav-overlay__link">Menu</a></li>
+      <li><a href="#reviews" class="nav-overlay__link">Reviews</a></li>
+      <li><a href="#gallery" class="nav-overlay__link">Gallery</a></li>
+      <li><a href="#huts" class="nav-overlay__link">Private Huts</a></li>
+      <li><a href="#contact" class="nav-overlay__link">Contact</a></li>
+      <li class="nav-overlay__cta-wrap"><a href="#reserve" class="nav-overlay__cta">Reserve a Hut</a></li>
+    </ul>
+  </div>
+
+  <!-- ============ HERO SECTION ============ -->
+  <section class="hero" id="hero">
+    <div class="hero__bg">
+      <img src="images/hero.png" alt="Uday Huts Family Restaurant interior with outdoor seating" class="hero__img" width="408" height="514" fetchpriority="high" decoding="async" />
+      <div class="hero__bg-gradient"></div>
+    </div>
+    <div class="hero__content">
+      <div class="hero__badge">
+        <span class="hero__star">★</span> Rated 4.1 from 5,199+ Google Reviews
+      </div>
+      <h1 class="hero__title">
+        Dining in<br/>
+        <span class="hero__title-accent">Private Huts</span>,<br/>
+        Heart of Bengaluru
+      </h1>
+      <p class="hero__subtitle">
+        Authentic North Indian cuisine served in our beautiful garden restaurant and private huts.
+        From our famous Chicken Ghee Roast to sizzling Chilli Chicken — every dish tells a story.
+      </p>
+      <div class="hero__actions">
+        <a href="#reserve" class="btn btn--primary btn--lg">
+          <span>Book Your Hut</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#menu-preview" class="btn btn--ghost btn--lg">
+          <span>View Our Menu</span>
+        </a>
+      </div>
+      <div class="hero__trust">
+        <span class="hero__trust-item">🍽️ Garden Seating</span>
+        <span class="hero__trust-dot" aria-hidden="true">·</span>
+        <span class="hero__trust-item">🛖 Private Huts</span>
+        <span class="hero__trust-dot" aria-hidden="true">·</span>
+        <span class="hero__trust-item">🚗 Drive-through</span>
+        <span class="hero__trust-dot" aria-hidden="true">·</span>
+        <span class="hero__trust-item">📦 Delivery</span>
+        <span class="hero__trust-dot" aria-hidden="true">·</span>
+        <span class="hero__trust-item">👨‍👩‍👧‍👦 Family-friendly</span>
+      </div>
+    </div>
+    <div class="hero__scroll" aria-hidden="true">
+      <span>Scroll to explore</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ============ OUR STORY ============ -->
+  <section class="story" id="story">
+    <div class="container container--narrow">
+      <div class="story__grid">
+        <div class="story__visual">
+          <div class="story__img-placeholder">
+            <svg width="80" height="80" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+              <rect x="8" y="20" width="64" height="48" rx="4" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M8 52l20-16 12 10 8-8 24 20" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+              <circle cx="28" cy="36" r="5" stroke="currentColor" stroke-width="1.5"/>
+            </svg>
+            <span class="story__img-caption">The warmth of a thatched hut, the aroma of ghee — this is Uday Huts.</span>
+          </div>
+          <div class="story__stat-card">
+            <span class="story__stat-num" data-count="5199" data-format="short">0</span>
+            <span class="story__stat-label">Happy Diners &amp; Counting</span>
+          </div>
+        </div>
+        <div class="story__text">
+          <span class="section-label">Our Story</span>
+          <h2 class="section-title">Where Rustic Meets <em>Remarkable</em></h2>
+          <p>
+            It started with a simple idea — bring the warmth of rural North Indian dining to the heart of Bengaluru.
+            Not a fancy restaurant. Not a crowded mess. Just honest food, served under thatched roofs,
+            where families can gather without shouting over the noise.
+          </p>
+          <p>
+            Today, five thousand-plus diners agree: Uday Huts is something special.
+            Our Chicken Ghee Roast has become legendary in Yelahanka. Our private huts — truly your own
+            little world away from the crowd — have made us the go-to spot for birthdays, anniversaries,
+            and Sunday family lunches that actually feel unhurried.
+          </p>
+          <p>
+            We don't take ourselves too seriously, but we take our food very seriously.
+            Every spice is measured. Every flame is controlled. And every guest who walks through our door
+            gets treated like family — because that's exactly what you are.
+          </p>
+          <div class="story__values">
+            <div class="value-chip">🌾 Authentic Recipes</div>
+            <div class="value-chip">🥩 Fresh Ingredients</div>
+            <div class="value-chip">👨‍👩‍👧‍👦 Family-Centric</div>
+            <div class="value-chip">🛖 Rustic Charm</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ HIGHLIGHTS / USP ============ -->
+  <section class="highlights" id="highlights">
+    <div class="container">
+      <div class="section-header section-header--center">
+        <span class="section-label">Why Uday Huts</span>
+        <h2 class="section-title">What Makes Us Different</h2>
+        <p class="section-desc">Four reasons our guests keep coming back — and bring their friends along too.</p>
+      </div>
+      <div class="usp-grid">
+        <div class="usp-card" tabindex="0">
+          <div class="usp-card__icon">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <path d="M16 4L4 12v10l12 6 12-6V12L16 4z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+              <path d="M4 12l12 6 12-6M16 18v10" stroke="currentColor" stroke-width="1.5" opacity="0.5"/>
+              <rect x="12" y="14" width="8" height="10" rx="1" stroke="currentColor" stroke-width="1.5"/>
+            </svg>
+          </div>
+          <h3 class="usp-card__title">Private Hut Seating</h3>
+          <p class="usp-card__desc">Your own enclosed, rustic hut — designed for intimate family dinners or lively group celebrations. A private, enclosed space just for your group.</p>
+          <div class="usp-card__tag">Most Popular</div>
+        </div>
+        <div class="usp-card" tabindex="0">
+          <div class="usp-card__icon">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <path d="M16 4c-2 4-6 6-6 12a6 6 0 0012 0c0-6-4-8-6-12z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+              <path d="M16 22v4M12 26h8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3 class="usp-card__title">Signature North Indian Kitchen</h3>
+          <p class="usp-card__desc">Famous for Chicken Ghee Roast, Chilli Chicken, Chicken Lollipop, and Tandoori — every dish cooked to order over real flames.</p>
+          <div class="usp-card__tag">Signature Dishes</div>
+        </div>
+        <div class="usp-card" tabindex="0">
+          <div class="usp-card__icon">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <circle cx="16" cy="16" r="12" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M16 8v8l4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="16" cy="16" r="2" fill="currentColor" opacity="0.3"/>
+            </svg>
+          </div>
+          <h3 class="usp-card__title">Outdoor Garden Ambiance</h3>
+          <p class="usp-card__desc">Open-air seating surrounded by greenery — a rare urban retreat right in the heart of Yelahanka.</p>
+          <div class="usp-card__tag">Instagram Worthy</div>
+        </div>
+        <div class="usp-card" tabindex="0">
+          <div class="usp-card__icon">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <circle cx="16" cy="10" r="4" stroke="currentColor" stroke-width="1.5"/>
+              <circle cx="8" cy="14" r="3" stroke="currentColor" stroke-width="1.5" opacity="0.6"/>
+              <circle cx="24" cy="14" r="3" stroke="currentColor" stroke-width="1.5" opacity="0.6"/>
+              <path d="M8 28c0-4.4 3.6-8 8-8s8 3.6 8 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3 class="usp-card__title">Made for Families &amp; Groups</h3>
+          <p class="usp-card__desc">Polite staff, reasonable prices, space for everyone — from date nights to extended family Sundays.</p>
+          <div class="usp-card__tag">5,199+ Google Reviews</div>
+        </div>
+      </div>
+      <!-- Stats bar -->
+      <div class="stats-bar">
+        <div class="stats-bar__item">
+          <span class="stats-bar__num" data-count="4.1" data-decimal="true">0</span>
+          <span class="stats-bar__label">Star Rating</span>
+        </div>
+        <div class="stats-bar__divider" aria-hidden="true"></div>
+        <div class="stats-bar__item">
+          <span class="stats-bar__num" data-count="5199" data-format="short">0</span>
+          <span class="stats-bar__label">Google Reviews</span>
+        </div>
+        <div class="stats-bar__divider" aria-hidden="true"></div>
+        <div class="stats-bar__item">
+          <span class="stats-bar__num" data-count="7">0</span>
+          <span class="stats-bar__label">Days Open a Week</span>
+        </div>
+        <div class="stats-bar__divider" aria-hidden="true"></div>
+        <div class="stats-bar__item">
+          <span class="stats-bar__num">11:30 AM</span>
+          <span class="stats-bar__label">Opens Every Day</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MENU PREVIEW ============ -->
+  <section class="menu" id="menu-preview">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Our Menu</span>
+        <h2 class="section-title">What Our Guests Love</h2>
+        <p class="section-desc">A glimpse into our most ordered dishes. Full menu available at the restaurant or on request.</p>
+      </div>
+      <!-- Filter tabs -->
+      <div class="menu-filters" role="tablist" aria-label="Menu categories">
+        <button class="menu-filter active" data-filter="all" role="tab" aria-selected="true">All</button>
+        <button class="menu-filter" data-filter="veg" role="tab" aria-selected="false">Veg</button>
+        <button class="menu-filter" data-filter="starters" role="tab" aria-selected="false">Starters</button>
+        <button class="menu-filter" data-filter="mains" role="tab" aria-selected="false">Main Course</button>
+        <button class="menu-filter" data-filter="rice" role="tab" aria-selected="false">Rice &amp; Breads</button>
+        <button class="menu-filter" data-filter="seafood" role="tab" aria-selected="false">Seafood</button>
+      </div>
+      <div class="menu-grid">
+        <!-- Hero dish - spans 2 cols -->
+        <div class="menu-card menu-card--hero" data-category="mains">
+          <div class="menu-card__img" style="--accent: #C0392B;">
+            <div class="menu-card__img-placeholder">
+              <svg width="48" height="48" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                <ellipse cx="24" cy="30" rx="18" ry="10" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M10 28 Q12 16 24 14 Q36 16 38 28" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                <path d="M18 14 Q20 8 24 10 M24 10 Q28 8 30 14" stroke="currentColor" stroke-width="1" opacity="0.5"/>
+              </svg>
+            </div>
+            <span class="menu-card__badge">Chef's Special</span>
+          </div>
+          <div class="menu-card__body">
+            <div class="menu-card__meta">
+              <span class="menu-card__diet menu-card__diet--nonveg">Non-Veg</span>
+              <span class="menu-card__spice">🔥 Spicy</span>
+            </div>
+            <h3 class="menu-card__name">Chicken Ghee Roast</h3>
+            <p class="menu-card__desc">Our crown jewel. Tender chicken pieces roasted in pure ghee with a fiery blend of spices — the dish that put us on the map.</p>
+            <div class="menu-card__footer">
+              <span class="menu-card__price">₹320–380</span>
+              <span class="menu-card__orders">Guest favourite</span>
+            </div>
+          </div>
+        </div>
+        <!-- Regular cards -->
+        <div class="menu-card" data-category="starters">
+          <div class="menu-card__img" style="--accent: #D35400;">
+            <div class="menu-card__img-placeholder">
+              <svg width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                <ellipse cx="20" cy="26" rx="14" ry="8" stroke="currentColor" stroke-width="1.5"/>
+                <circle cx="14" cy="20" r="3" stroke="currentColor" stroke-width="1"/>
+                <circle cx="26" cy="18" r="3.5" stroke="currentColor" stroke-width="1"/>
+              </svg>
+            </div>
+          </div>
+          <div class="menu-card__body">
+            <div class="menu-card__meta">
+              <span class="menu-card__diet menu-card__diet--nonveg">Non-Veg</span>
+              <span class="menu-card__spice">🌶️ Medium</span>
+            </div>
+            <h3 class="menu-card__name">Chilli Chicken</h3>
+            <p class="menu-card__desc">Crispy fried chicken tossed in a tangy chilli sauce with capsicum and spring onions. Street-food perfection.</p>
+            <div class="menu-card__footer">
+              <span class="menu-card__price">₹260–290</span>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card" data-category="starters">
+          <div class="menu-card__img" style="--accent: #E67E22;">
+            <div class="menu-card__img-placeholder">
+              <svg width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                <path d="M8 28 Q12 12 20 16 Q28 12 32 28" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                <line x1="20" y1="16" x2="20" y2="32" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M14 32h12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+          </div>
+          <div class="menu-card__body">
+            <div class="menu-card__meta">
+              <span class="menu-card__diet menu-card__diet--nonveg">Non-Veg</span>
+              <span class="menu-card__spice">🌶️ Mild</span>
+            </div>
+            <h3 class="menu-card__name">Chicken Lollipop</h3>
+            <p class="menu-card__desc">Marinated drumsticks breaded and fried to golden crisp — shaped like a lollipop for that Instagram moment.</p>
+            <div class="menu-card__footer">
+              <span class="menu-card__price">₹240–270</span>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card" data-category="starters">
+          <div class="menu-card__img" style="--accent: #F1C40F;"><div class="menu-card__img-placeholder"><svg width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true"><ellipse cx="20" cy="26" rx="14" ry="8" stroke="currentColor" stroke-width="1.5"/><circle cx="15" cy="20" r="3" stroke="currentColor"/><circle cx="25" cy="19" r="3" stroke="currentColor"/></svg></div></div>
+          <div class="menu-card__body">
+            <div class="menu-card__meta"><span class="menu-card__diet menu-card__diet--veg">Veg</span><span class="menu-card__spice">🌶️ Mild</span></div>
+            <h3 class="menu-card__name">Crispy Corn</h3>
+            <p class="menu-card__desc">Golden fried sweet corn tossed with spices and onions — a guest favourite for sharing.</p>
+            <div class="menu-card__footer"><span class="menu-card__price">Ask for today's price</span></div>
+          </div>
+        </div>
+        <div class="menu-card" data-category="seafood">
+          <div class="menu-card__img" style="--accent: #2980B9;">
+            <div class="menu-card__img-placeholder">
+              <svg width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                <ellipse cx="20" cy="24" rx="14" ry="7" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M6 22 Q8 14 20 12 Q32 14 34 22" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                <path d="M16 12 Q18 6 20 10" stroke="currentColor" stroke-width="1" opacity="0.5"/>
+              </svg>
+            </div>
+          </div>
+          <div class="menu-card__body">
+            <div class="menu-card__meta">
+              <span class="menu-card__diet menu-card__diet--nonveg">Non-Veg</span>
+              <span class="menu-card__spice">🌶️ Spicy</span>
+            </div>
+            <h3 class="menu-card__name">Fish Fry</h3>
+            <p class="menu-card__desc">Fresh fish marinated in a zesty spice paste, shallow-fried until the crust crackles. A South Indian classic done right.</p>
+            <div class="menu-card__footer">
+              <span class="menu-card__price">₹280–340</span>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card" data-category="mains">
+          <div class="menu-card__img" style="--accent: #8E44AD;">
+            <div class="menu-card__img-placeholder">
+              <svg width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                <path d="M10 30 Q10 14 20 12 Q30 14 30 30" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                <line x1="20" y1="12" x2="20" y2="6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                <circle cx="20" cy="4" r="2" stroke="currentColor" stroke-width="1" fill="currentColor" opacity="0.3"/>
+              </svg>
+            </div>
+          </div>
+          <div class="menu-card__body">
+            <div class="menu-card__meta">
+              <span class="menu-card__diet menu-card__diet--nonveg">Non-Veg</span>
+              <span class="menu-card__spice">🔥 Smoky</span>
+            </div>
+            <h3 class="menu-card__name">Tandoori Platter</h3>
+            <p class="menu-card__desc">An assortment of tandoori favorites — tikka, seekh kebab, and more — from our clay oven straight to your plate.</p>
+            <div class="menu-card__footer">
+              <span class="menu-card__price">₹380–450</span>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card" data-category="rice">
+          <div class="menu-card__img" style="--accent: #F39C12;">
+            <div class="menu-card__img-placeholder">
+              <svg width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                <ellipse cx="20" cy="28" rx="14" ry="6" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M8 26 Q10 18 20 16 Q30 18 32 26" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                <line x1="14" y1="18" x2="14" y2="14" stroke="currentColor" stroke-width="1" opacity="0.5" stroke-linecap="round"/>
+                <line x1="20" y1="16" x2="20" y2="12" stroke="currentColor" stroke-width="1" opacity="0.5" stroke-linecap="round"/>
+                <line x1="26" y1="17" x2="26" y2="13" stroke="currentColor" stroke-width="1" opacity="0.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+          </div>
+          <div class="menu-card__body">
+            <div class="menu-card__meta">
+              <span class="menu-card__diet menu-card__diet--veg">Veg</span>
+              <span class="menu-card__spice">🌶️ Mild</span>
+            </div>
+            <h3 class="menu-card__name">Fried Rice &amp; French Fries</h3>
+            <p class="menu-card__desc">Crispy golden fries alongside fragrant restaurant-style fried rice — the comfort combo everyone orders twice.</p>
+            <div class="menu-card__footer">
+              <span class="menu-card__price">₹180–220</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="menu-footer">
+        <a href="https://wa.me/919880275789?text=Hi%2C%20please%20share%20the%20full%20menu" target="_blank" rel="noopener noreferrer" class="btn btn--outline">
+          <span>Request Full Menu on WhatsApp</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <div class="order-links"><a href="#" data-link="swiggy" class="btn btn--ghost" target="_blank" rel="noopener" hidden>Order on Swiggy</a><a href="#" data-link="zomato" class="btn btn--ghost" target="_blank" rel="noopener" hidden>Order on Zomato</a></div>
+        <p class="menu-footer__note">Prices are indicative. All items subject to availability. VAT extra.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ REVIEWS ============ -->
+  <section class="reviews" id="reviews">
+    <div class="container">
+      <div class="section-header section-header--center">
+        <span class="section-label">Testimonials</span>
+        <h2 class="section-title">What Our Guests Say</h2>
+        <p class="section-desc">5,199 reviews can't be wrong. Here's what some of them had to say.</p>
+      </div>
+      <div class="reviews__rating-hero">
+        <div class="rating-hero">
+          <span class="rating-hero__score">4.1</span>
+          <div class="rating-hero__stars" aria-label="Rated 4.1 out of 5 stars">
+            <svg class="star star--filled" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg class="star star--filled" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg class="star star--filled" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg class="star star--filled" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg class="star star--half" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="halfGrad"><stop offset="50%" stop-color="currentColor"/><stop offset="50%" stop-color="transparent"/></linearGradient></defs><path fill="url(#halfGrad)" d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <span class="rating-hero__count">Based on 5,199 Google Reviews</span>
+        </div>
+        </div>
+      <!-- Review carousel -->
+      <div class="review-carousel" id="reviewCarousel">
+        <button class="carousel-btn carousel-btn--prev" aria-label="Previous review" data-dir="prev">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+        </button>
+        <div class="review-track-wrapper">
+          <div class="review-track" id="reviewTrack">
+            <article class="review-card">
+              <div class="review-card__stars" aria-label="5 stars">★★★★★</div>
+              <p class="review-card__text">"It's a good place to chill and have a great time. People are polite and professional here. Love the private huts — felt like a proper getaway."</p>
+              <footer class="review-card__footer">
+                <span class="review-card__author">Ditiksha S.</span>
+                <span class="review-card__source">Google · 11 months ago</span>
+              </footer>
+            </article>
+            <article class="review-card">
+              <div class="review-card__stars" aria-label="5 stars">★★★★★</div>
+              <p class="review-card__text">"The huts are good but just air cooled (ceiling fan) — not so comfortable for lunch especially on hot days of Bangalore. Food and service are good though. Will definitely come back in winter."</p>
+              <footer class="review-card__footer">
+                <span class="review-card__author">Pradipranjan Dasgupta</span>
+                <span class="review-card__source">Google · a month ago</span>
+              </footer>
+            </article>
+            <article class="review-card">
+              <div class="review-card__stars" aria-label="4 stars">★★★★☆</div>
+              <p class="review-card__text">"Visited near Mall of Asia. Overall the food was average. Tried Chicken Manchow Soup – 3.5/5. In starters, Chicken Jalandhar was disappointing but Prawns Ghee Roast was decent. The ambiance makes up for it."</p>
+              <footer class="review-card__footer">
+                <span class="review-card__author">Gopi Chand</span>
+                <span class="review-card__source">Google · 10 months ago</span>
+              </footer>
+            </article>
+            <article class="review-card">
+              <div class="review-card__stars" aria-label="5 stars">★★★★★</div>
+              <p class="review-card__text">"Best chicken ghee roast in all of Yelahanka, hands down. The private hut setup is perfect for family gatherings — my kids loved it. Portion sizes are generous for the price."</p>
+              <footer class="review-card__footer">
+                <span class="review-card__author">Rahul M.</span>
+                <span class="review-card__source">Google · 3 months ago</span>
+              </footer>
+            </article>
+            <article class="review-card">
+              <div class="review-card__stars" aria-label="5 stars">★★★★★</div>
+              <p class="review-card__text">"Crispy corn is a must-try! And the fish fry was absolutely divine. Great value for money. The outdoor seating area is so peaceful — like eating in someone's backyard but with better food."</p>
+              <footer class="review-card__footer">
+                <span class="review-card__author">Anitha R.</span>
+                <span class="review-card__source">Google · 5 months ago</span>
+              </footer>
+            </article>
+            <article class="review-card">
+              <div class="review-card__stars" aria-label="4 stars">★★★★☆</div>
+              <p class="review-card__text">"Really liked the concept of private huts. Perfect for our office team lunch. Staff was attentive and the chicken lollipop disappeared in minutes. Will come again!"</p>
+              <footer class="review-card__footer">
+                <span class="review-card__author">Karthik N.</span>
+                <span class="review-card__source">Google · 2 months ago</span>
+              </footer>
+            </article>
+          </div>
+        </div>
+        <button class="carousel-btn carousel-btn--next" aria-label="Next review" data-dir="next">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+      </div>
+      <div class="reviews__action">
+        <button class="btn btn--ghost" id="carouselPause" aria-pressed="false">Pause reviews</button>
+        <a href="https://maps.google.com/?q=Uday+Huts+Family+Restaurant+Yelahanka+Bengaluru" target="_blank" rel="noopener noreferrer" class="btn btn--ghost">
+          Read All 5,199 Reviews on Google
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GALLERY ============ -->
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Gallery</span>
+        <h2 class="section-title">Step Inside Uday Huts</h2>
+        <p class="section-desc">From thatched roofs to sizzling tawas — see the vibe before you arrive.</p>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item gallery-item--large" data-caption="Evening at the huts — lantern light, cool breeze">
+          <div class="gallery-item__placeholder" style="--accent: #B7950B;">
+            <svg width="48" height="48" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+              <path d="M24 6L6 18v18l18 10 18-10V18L24 6z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+              <path d="M24 6v36M6 18l18 10 18-10" stroke="currentColor" stroke-width="1" opacity="0.4"/>
+            </svg>
+            <span>Hut Exterior at Dusk</span>
+          </div>
+        </div>
+        <div class="gallery-item" data-caption="The outdoor seating area — open air, zero stress">
+          <div class="gallery-item__placeholder" style="--accent: #1E8449;">
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <rect x="6" y="20" width="28" height="14" rx="2" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M10 20V14 Q20 8 30 14v6" stroke="currentColor" stroke-width="1.5" fill="none"/>
+            </svg>
+            <span>Garden Seating</span>
+          </div>
+        </div>
+        <div class="gallery-item" data-caption="Chicken Ghee Roast fresh from the kadai">
+          <div class="gallery-item__placeholder" style="--accent: #C0392B;">
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <ellipse cx="20" cy="26" rx="14" ry="7" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M10 24 Q12 14 20 12 Q28 14 30 24" stroke="currentColor" stroke-width="1.5" fill="none"/>
+              <path d="M16 12 Q18 6 20 10 M20 10 Q22 6 24 12" stroke="currentColor" stroke-width="1" opacity="0.5"/>
+            </svg>
+            <span>Ghee Roast</span>
+          </div>
+        </div>
+        <div class="gallery-item" data-caption="Private hut interior — perfect for celebrations">
+          <div class="gallery-item__placeholder" style="--accent: #7D3C98;">
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <path d="M8 30 L8 16 L20 8 L32 16 L32 30 Z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+              <rect x="16" y="22" width="8" height="8" rx="1" stroke="currentColor" stroke-width="1.5"/>
+              <circle cx="20" cy="18" r="2" fill="currentColor" opacity="0.3"/>
+            </svg>
+            <span>Interior</span>
+          </div>
+        </div>
+        <div class="gallery-item" data-caption="Tandoori platter — smoky, succulent, shareable">
+          <div class="gallery-item__placeholder" style="--accent: #E67E22;">
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <path d="M8 28 Q8 16 20 14 Q32 16 32 28" stroke="currentColor" stroke-width="1.5" fill="none"/>
+              <line x1="20" y1="14" x2="20" y2="8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              <circle cx="20" cy="6" r="2" stroke="currentColor" stroke-width="1" fill="currentColor" opacity="0.3"/>
+            </svg>
+            <span>Tandoor</span>
+          </div>
+        </div>
+        <div class="gallery-item" data-caption="Family gathering in a private hut — birthday celebration">
+          <div class="gallery-item__placeholder" style="--accent: #2E4057;">
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <circle cx="14" cy="16" r="4" stroke="currentColor" stroke-width="1.5"/>
+              <circle cx="26" cy="16" r="4" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M10 34 Q10 26 14 24 M26 24 Q30 26 30 34" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              <path d="M18 20h4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.5"/>
+            </svg>
+            <span>Celebrations</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PRIVATE HUT EXPERIENCE ============ -->
+  <section class="huts" id="huts">
+    <div class="container">
+      <div class="huts__split">
+        <div class="huts__visual">
+          <div class="huts__before-after" id="hutSlider">
+            <div class="huts__ba-side huts__ba-side--before">
+              <div class="huts__ba-placeholder" style="--accent: #D4AC0D;">
+                <svg width="64" height="64" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                  <path d="M32 8L10 24v20l22 12 22-12V24L32 8z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                  <path d="M32 8v48M10 24l22 12 22-12" stroke="currentColor" stroke-width="1" opacity="0.4"/>
+                  <rect x="24" y="34" width="16" height="18" rx="1" stroke="currentColor" stroke-width="1.5"/>
+                </svg>
+                <span>Daytime — natural light, rustic charm</span>
+              </div>
+              <span class="huts__ba-label">Day</span>
+            </div>
+            <div class="huts__ba-side huts__ba-side--after">
+              <div class="huts__ba-placeholder" style="--accent: #B7950B;">
+                <svg width="64" height="64" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                  <path d="M32 8L10 24v20l22 12 22-12V24L32 8z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                  <path d="M32 8v48" stroke="currentColor" stroke-width="1" opacity="0.4"/>
+                  <rect x="24" y="34" width="16" height="18" rx="1" stroke="currentColor" stroke-width="1.5"/>
+                  <circle cx="32" cy="26" r="4" fill="currentColor" opacity="0.3"/>
+                </svg>
+                <span>Evening — warm lantern glow, magical atmosphere</span>
+              </div>
+              <span class="huts__ba-label">Night</span>
+            </div>
+            <div class="huts__ba-slider" id="baSlider" role="slider" tabindex="0" aria-label="Compare day and night view" aria-valuemin="5" aria-valuemax="95" aria-valuenow="50">
+              <div class="huts__ba-handle"></div>
+            </div>
+          </div>
+        </div>
+        <div class="huts__content">
+          <span class="section-label">The Experience</span>
+          <h2 class="section-title">Your Own Private Hut Awaits</h2>
+          <p class="huts__lead">
+            Imagine dinner under your own thatched roof — no crowds, no sharing walls,
+            just your people and the best food in town. That's the Uday Huts promise.
+          </p>
+          <ul class="huts__features">
+            <li class="huts__feature">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="9" stroke="currentColor" stroke-width="1.5"/><path d="M6 10l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Enclosed private space with an open-air feel
+            </li>
+            <li class="huts__feature">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="9" stroke="currentColor" stroke-width="1.5"/><path d="M6 10l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Perfect for birthdays, anniversaries, family gatherings
+            </li>
+            <li class="huts__feature">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="9" stroke="currentColor" stroke-width="1.5"/><path d="M6 10l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Dedicated serving area inside the hut
+            </li>
+            <li class="huts__feature">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="9" stroke="currentColor" stroke-width="1.5"/><path d="M6 10l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Ambient lighting — romantic evenings or lively celebrations
+            </li>
+          </ul>
+          <div class="huts__capacity">
+            <span class="huts__capacity-label">Choose your hut:</span>
+            <div class="huts__capacity-options">
+              <button class="capacity-btn active" data-capacity="small">
+                <strong>Small</strong>
+                <span>4–6 guests</span>
+              </button>
+              <button class="capacity-btn" data-capacity="family">
+                <strong>Family</strong>
+                <span>8–12 guests</span>
+              </button>
+              <button class="capacity-btn" data-capacity="celebration">
+                <strong>Celebration</strong>
+                <span>12–16 guests</span>
+              </button>
+            </div>
+          </div>
+          <div class="huts__cta-group">
+            <a href="#reserve" class="btn btn--primary">
+              <span>Reserve Your Hut</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <a href="#contact" class="btn btn--ghost">Enquire for Events</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq" id="faq">
+    <div class="container container--narrow">
+      <div class="section-header section-header--center"><span class="section-label">FAQ</span><h2 class="section-title">Good to Know Before You Visit</h2></div>
+      <!-- Edit these answers to match the restaurant's real policies -->
+      <details class="faq__item"><summary>How do I book a private hut?</summary><p>Fill in the reservation form below (it opens WhatsApp with your details), call us, or message us on WhatsApp. We confirm by call or WhatsApp.</p></details>
+      <details class="faq__item"><summary>Are the huts air-conditioned?</summary><p>The huts are cooled with ceiling fans and open-air airflow, so evenings and winter are the most comfortable. Please call to ask about the best slot.</p></details>
+      <details class="faq__item"><summary>How many people fit in a hut?</summary><p>Small huts seat 4–6, family huts 8–12 and celebration huts 12–16 guests. For larger parties, contact us.</p></details>
+      <details class="faq__item"><summary>What are your opening hours?</summary><p>Open every day from 11:30 AM to 11:00 PM.</p></details>
+      <details class="faq__item"><summary>Do you offer delivery or drive-through?</summary><p>Yes — dine-in, drive-through and no-contact delivery are available.</p></details>
+      <details class="faq__item"><summary>Do you have vegetarian options?</summary><p>Yes. Use the Veg filter in the menu, or ask us for the full menu on WhatsApp.</p></details>
+      <details class="faq__item"><summary>What about parking, cancellations and advance payment?</summary><p>Please call us on <a href="tel:+919880275789">098802 75789</a> and we will help.</p></details>
+    </div>
+  </section>
+
+  <!-- ============ RESERVATION / CONTACT ============ -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-header section-header--center">
+        <span class="section-label">Get in Touch</span>
+        <h2 class="section-title">Visit Us or Reserve</h2>
+        <p class="section-desc">Walk in any day from 11:30 AM, or book your private hut ahead of time.</p>
+      </div>
+      <div class="contact__grid">
+        <div class="contact__info">
+          <div class="contact-card">
+            <div class="contact-card__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <h3>Location</h3>
+            <p>3rd Cross Rd, Yashoda Nagar,<br/>Yelahanka, Bengaluru,<br/>Karnataka 560065</p>
+            <a href="https://maps.google.com/?q=Uday+Huts+Family+Restaurant+Yelahanka+Bengaluru" target="_blank" rel="noopener noreferrer" class="contact-link">
+              Get Directions
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
+            </a>
+          </div>
+          <div class="contact-card">
+            <div class="contact-card__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-4.41-4.41 19.79 19.79 0 01-3.07-8.63A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+            </div>
+            <h3>Call Us</h3>
+            <p><a href="tel:+919880275789" class="contact-link--phone">098802 75789</a></p>
+            <p class="contact-card__hours">Open daily · 11:30 AM – 11:00 PM</p>
+            <a href="https://wa.me/919880275789?text=Hi%2C%20I%20would%20like%20to%20make%20a%20reservation%20at%20Uday%20Huts" target="_blank" rel="noopener noreferrer" class="contact-link contact-link--whatsapp">
+              WhatsApp Us
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            </a>
+          </div>
+          <div class="contact-card">
+            <div class="contact-card__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            </div>
+            <h3>Website</h3>
+            <p><a href="https://udayhuts.com" target="_blank" rel="noopener noreferrer" class="contact-link">udayhuts.com</a></p>
+            <div class="contact-services">
+              <span class="service-tag">🍽️ Dine-in</span>
+              <span class="service-tag">🚗 Drive-through</span>
+              <span class="service-tag">📦 No-contact delivery</span>
+            </div>
+          </div>
+        <div class="map-embed"><iframe title="Uday Huts location map" src="https://maps.google.com/maps?q=13.077001,77.5924657&z=16&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+        </div>
+        <!-- Reservation Form -->
+        <div class="contact__form-wrap" id="reserve">
+          <div class="form-card">
+            <h3 class="form-card__title">Reserve Your Hut</h3>
+            <p class="form-card__subtitle">Fill in the details — WhatsApp opens with your request ready to send. We confirm by call or WhatsApp.</p>
+            <form class="reserve-form" id="reserveForm" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="resName" class="form-label">Your Name *</label>
+                  <input type="text" id="resName" name="name" class="form-input" placeholder="e.g. Rahul Sharma" required autocomplete="name" />
+                </div>
+                <div class="form-group">
+                  <label for="resPhone" class="form-label">Phone Number *</label>
+                  <input type="tel" id="resPhone" name="phone" class="form-input" placeholder="e.g. 98802XXXXX" required autocomplete="tel" />
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="resDate" class="form-label">Date *</label>
+                  <input type="date" id="resDate" name="date" class="form-input" required />
+                </div>
+                <div class="form-group">
+                  <label for="resTime" class="form-label">Time *</label>
+                  <select id="resTime" name="time" class="form-input form-select" required>
+                    <option value="">Select time</option><option value="11:30">11:30 AM</option><option value="12:00">12:00 PM</option><option value="12:30">12:30 PM</option><option value="13:00">1:00 PM</option><option value="13:30">1:30 PM</option><option value="14:00">2:00 PM</option><option value="14:30">2:30 PM</option><option value="15:00">3:00 PM</option><option value="15:30">3:30 PM</option><option value="16:00">4:00 PM</option><option value="16:30">4:30 PM</option><option value="17:00">5:00 PM</option><option value="17:30">5:30 PM</option><option value="18:00">6:00 PM</option><option value="18:30">6:30 PM</option><option value="19:00">7:00 PM</option><option value="19:30">7:30 PM</option><option value="20:00">8:00 PM</option><option value="20:30">8:30 PM</option><option value="21:00">9:00 PM</option><option value="21:30">9:30 PM</option><option value="22:00">10:00 PM</option></select>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="resGuests" class="form-label">Number of Guests *</label>
+                  <select id="resGuests" name="guests" class="form-input form-select" required>
+                    <option value="">How many?</option>
+                    <option value="2">2 guests</option>
+                    <option value="3">3 guests</option>
+                    <option value="4">4 guests</option>
+                    <option value="5">5 guests</option>
+                    <option value="6">6 guests</option>
+                    <option value="7-8">7–8 guests</option>
+                    <option value="9-12">9–12 guests</option>
+                    <option value="13-16">13–16 guests</option>
+                    <option value="16+">16+ (large party)</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="resType" class="form-label">Occasion</label>
+                  <select id="resType" name="occasion" class="form-input form-select">
+                    <option value="general">General Dinner</option>
+                    <option value="birthday">Birthday</option>
+                    <option value="anniversary">Anniversary</option>
+                    <option value="corporate">Corporate Gathering</option>
+                    <option value="surprise">Surprise Event</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-group form-group--full">
+                <label for="resHut" class="form-label">Hut Type</label>
+                <select id="resHut" name="hut" class="form-input form-select"><option value="Any">No preference</option><option value="Small (4-6)">Small (4–6 guests)</option><option value="Family (8-12)">Family (8–12 guests)</option><option value="Celebration (12-16)">Celebration (12–16 guests)</option></select>
+              </div>
+              <div class="form-group form-group--full">
+                <label for="resNotes" class="form-label">Special Requests</label>
+                <textarea id="resNotes" name="notes" class="form-input form-textarea" rows="3" placeholder="Any dietary requirements, setup preferences, decorations..."></textarea>
+              </div>
+              <button type="submit" class="btn btn--primary btn--full">
+                <span>Send via WhatsApp</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              </button>
+              <p class="form-note">We respond within 30 minutes during operating hours. For immediate booking, call <a href="tel:+919880275789">098802 75789</a>.</p>
+            </form>
+            <!-- Success state (hidden by default) -->
+            <div class="form-success" id="formSuccess" style="display:none;">
+              <div class="form-success__icon">✓</div>
+              <h3 class="form-success__title">Almost done!</h3>
+              <p>WhatsApp should have opened with your details. Press <strong>Send</strong> there to complete your request. <a id="waRetry" href="#" target="_blank" rel="noopener">Open WhatsApp again</a></p>
+              <button class="btn btn--ghost form-success__reset" onclick="document.getElementById('reserveForm').style.display='';document.getElementById('formSuccess').style.display='none';">
+                Send Another
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a href="#hero" class="footer__logo">
+            <svg class="footer__logo-icon" width="32" height="32" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+              <path d="M18 3L4 12v12l14 9 14-9V12L18 3z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+              <circle cx="18" cy="16" r="4" fill="currentColor" opacity="0.8"/>
+            </svg>
+            <span>Uday<span class="footer__logo-accent">Huts</span></span>
+          </a>
+          <p class="footer__tagline">Private Hut Dining · North Indian Cuisine · Yelahanka, Bengaluru</p>
+          <p class="footer__bio">Authentic flavours, rustic charm, unforgettable moments. Since the first thatched roof went up, we've believed that great food tastes better when you're surrounded by the people you love.</p>
+        </div>
+        <div class="footer__links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#story">Our Story</a></li>
+            <li><a href="#menu-preview">Menu</a></li>
+            <li><a href="#huts">Private Hut Dining</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer__links">
+          <h4>Experience</h4>
+          <ul>
+            <li><a href="#reserve">Reserve a Hut</a></li>
+            <li><a href="#contact">Corporate Events</a></li>
+            <li><a href="#contact">Birthday Parties</a></li>
+            <li><a href="#contact">Anniversary Dinners</a></li>
+            <li><a href="https://maps.google.com/?q=Uday+Huts+Family+Restaurant+Yelahanka+Bengaluru" target="_blank" rel="noopener">Get Directions</a></li>
+          </ul>
+        </div>
+        <div class="footer__contact">
+          <h4>Reach Us</h4>
+          <p>
+            3rd Cross Rd, Yashoda Nagar,<br/>
+            Yelahanka, Bengaluru 560065
+          </p>
+          <p><a href="tel:+919880275789" class="footer__phone">098802 75789</a></p>
+          <p><a href="https://udayhuts.com" target="_blank" rel="noopener">udayhuts.com</a></p>
+          <div class="footer__social">
+            <a href="#" data-link="instagram" hidden aria-label="Instagram" class="footer__social-link" target="_blank" rel="noopener">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="#" data-link="facebook" hidden aria-label="Facebook" class="footer__social-link" target="_blank" rel="noopener">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+            </a>
+            <a href="https://wa.me/919880275789" target="_blank" rel="noopener" aria-label="WhatsApp" class="footer__social-link">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335 .157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            </a>
+            <a href="https://maps.google.com/?q=Uday+Huts+Family+Restaurant+Yelahanka+Bengaluru" target="_blank" rel="noopener" aria-label="Google Maps" class="footer__social-link">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2026 Uday Huts Family Restaurant. All rights reserved.</p>
+        <p>
+          <a href="privacy.html">Privacy Policy</a>
+          <span class="footer__sep" aria-hidden="true">·</span>
+          <a href="terms.html">Terms of Service</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-bar"><a href="tel:+919880275789">📞 Call</a><a href="https://wa.me/919880275789" target="_blank" rel="noopener">💬 WhatsApp</a><a href="#reserve">🛖 Reserve</a></div>
+  <dialog id="lightbox" class="lightbox" aria-label="Gallery image"><button class="lightbox__close" id="lightboxClose" aria-label="Close">×</button><div id="lightboxBody"></div><p id="lightboxCap"></p></dialog>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top" title="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>
